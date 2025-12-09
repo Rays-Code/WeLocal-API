@@ -1,0 +1,103 @@
+const Handyman_Services = [
+
+  "Plumbing",
+  "Leak Repair",
+  "Tap Installation",
+  "Pipe Fitting",
+  "Drain Cleaning",
+  "Toilet Repair",
+  "Water Heater Repair",
+  "Water Purifier Installation",
+  "Sink Installation",
+  "Shower Installation",
+  
+  "Electrical Work",
+  "Switch & Socket Repair",
+  "Fan Installation",
+  "Light/Fancy Light Installation",
+  "Inverter Installation",
+  "Circuit Breaker Repair",
+  "Wiring & Rewiring",
+  "Meter Installation",
+  "Appliance Repair",
+  
+  "Carpentry",
+  "Furniture Assembly",
+  "Door Repair",
+  "Window Repair",
+  "Lock Installation",
+  "Shelf Installation",
+  "Curtain Rod Installation",
+  "Wood Polishing",
+  "Modular Furniture Fixing",
+
+  "Painting",
+  "Wall Painting",
+  "Ceiling Painting",
+  "Exterior Painting",
+  "Wallpaper Installation",
+  "Texture Painting",
+  
+  "AC Services",
+  "AC Repair",
+  "AC Installation",
+  "AC Uninstallation",
+  "Gas Refill",
+  "AC Cleaning",
+  
+  "Home Appliance Repair",
+  "Refrigerator Repair",
+  "Washing Machine Repair",
+  "Microwave Repair",
+  "TV Mounting & Repair",
+  "Geyser Repair",
+  "Chimney Repair",
+  "Water Purifier Repair",
+
+  "Cleaning Services",
+  "Bathroom Cleaning",
+  "Kitchen Cleaning",
+  "Sofa Cleaning",
+  "Carpet Cleaning",
+  "Full Home Deep Cleaning",
+
+  "Pest Control",
+  "Termite Control",
+  "Rodent Control",
+  "Cockroach Control",
+  "Mosquito Control",
+  
+  "Home Maintenance",
+  "House Shifting Help",
+  "Drilling & Hanging",
+  "Picture/Frame Mounting",
+  "Furniture Repair",
+  "Grout Filling",
+
+  "Civil Work",
+  "Tile Fitting",
+  "Marble Polishing",
+  "Cement Work",
+  "Wall Repair",
+  "Plaster Work",
+
+  "Gardening Services",
+  "Lawn Maintenance",
+  "Plant Care",
+  "Hedge Trimming",
+  "Garden Cleaning",
+
+  "Ro/Water Purifier Services",
+  "Filter Change",
+  "RO Installation",
+  "RO Uninstallation",
+
+  "General Handyman Tasks",
+  "Minor Repairs",
+  "Fixing Loose Items",
+  "Small Odd Jobs",
+  "Home Inspection"
+
+];
+
+export default Handyman_Services;
